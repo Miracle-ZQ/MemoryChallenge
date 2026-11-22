@@ -424,8 +424,8 @@ static void drawIntroduce(Font font)
     drawText(font, "普通模式按用时排名，使用亮牌的局不入榜。", 280, 20, COLOR_HINT);
     drawText(font, "自定义挑战", 330, 24, COLOR_OK);
     drawText(font, "行列可选 2 到 6，总牌数须为偶数；开局按设置时间亮牌。", 370, 20, COLOR_TITLE);
-    drawText(font, "固定两张配对，错配立即盖回并锁定 1 秒。", 405, 20, COLOR_TITLE);
+    drawText(font, "错配后保持亮面并锁定 1 秒，到期同时盖回。", 405, 20, COLOR_TITLE);
     drawText(font, "通关按棋盘及展示时间调整积分；每次主动亮牌再乘 0.97。", 440, 20, COLOR_TITLE);
-    drawText(font, "自定义模式只显示本局积分。", 475, 19, COLOR_HINT);
+    drawText(font, "通关后显示本局积分，并保存可入榜的成绩。", 475, 19, COLOR_HINT);
     drawButton(introduceBackButton, "返回", font);
 }
